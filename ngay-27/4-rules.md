@@ -1,11 +1,11 @@
 ﻿# Keeply · 5 luật xử lý
 
-Luật 1 là chốt an toàn tạm thời bổ sung sau khi đọc Khối 2 trong lúc L1 chờ mốc TỰ ĐO. So W1 ở cùng tuổi với hai đợt liền trước để tránh chọn riêng đợt tốt nhất. Chưa có cỡ mẫu từng đợt nên chỉ tạm giữ ngân sách. Các cỡ mẫu dưới đây là quy ước vận hành đề xuất.
+Ưu tiên kiểm tra Luật 1 khi chốt tháng vì nó bắt được trường hợp cả CAC lẫn phí AI cùng tăng nhẹ. Chẳng hạn CAC 426.000đ và AI 29.000đ đều ở vùng vàng nhưng 426.000 ÷ 70.000 ≈ 6,09 tháng đã vượt trần. Các cỡ mẫu dưới đây là quy ước vận hành đề xuất.
 
-## Luật 1 · L1 ⏹
-- NẾU: W1 đợt mới thấp hơn cả hai đợt trước (chênh < 0 điểm % với từng đợt)
-- TRONG: tuần W1 của ba đợt liên tiếp
-- VÀ: W0 đều bằng 100% và cùng định nghĩa ghi biên bản
+## Luật 1 · G2 ⏹
+- NẾU: G2 > 6 tháng theo phép tính G2 ở Trạm 3
+- TRONG: 1 tháng đã chốt chi phí
+- VÀ: ít nhất 30 khách mua mới từ quảng cáo và đủ hóa đơn AI cùng kỳ
 - THÌ: Dừng tăng ngân sách chiến dịch trong 7 ngày, tách W1 theo nguồn và phỏng vấn 5 người chỉ ghi một lần
 - KHÔNG THÌ: Không mua thêm lượt cài để bù người rời đi
 
@@ -30,12 +30,12 @@ Luật 1 là chốt an toàn tạm thời bổ sung sau khi đọc Khối 2 tron
 - THÌ: Dừng nhóm quảng cáo có CAC cao nhất trong tuần tới
 - KHÔNG THÌ: Không giảm giá gói tháng để kéo chuyển đổi
 
-## Luật 5 · G1
-- NẾU: tỷ lệ rời gói > 16,90%
-- TRONG: 1 tháng trọn vẹn
-- VÀ: ít nhất 100 khách trả phí đầu kỳ
-- THÌ: Gọi 10 khách đã hủy và thử nhắc lịch ghi cuộc họp thứ hai với nhóm đồng ý nhận tin
-- KHÔNG THÌ: Không tặng tháng miễn phí hàng loạt để che tỷ lệ hủy
+## Luật 5 · L1
+- NẾU: L1 thấp hơn mốc gộp hai đợt TỰ ĐO ở Trạm 3 (chênh lệch < 0 điểm %)
+- TRONG: 2 đợt tuần liên tiếp sau khi khóa mốc ngày 11/01/2027
+- VÀ: mỗi đợt có ít nhất 100 đăng ký đủ 14 ngày
+- THÌ: Thử nhắc lịch cuộc họp thứ hai cho một nửa số người đồng ý nhận tin, chia ngẫu nhiên và so L1 sau 14 ngày
+- KHÔNG THÌ: Không gửi thông báo hằng ngày để tăng lượt mở app
 
 ## Guardrail
 

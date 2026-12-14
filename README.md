@@ -115,5 +115,5 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
 - Đèn bật trước: L1 · Quay lại tuần 2 · XÁM. W1 đợt 3 đạt 49% trên cohort W0, chưa có mẫu số toàn bộ đăng ký.
-- Luật chạy đầu tiên: Luật 1 · W1 giảm 58% → 55% → 49% ở ba đợt cùng W0 = 100%. Tạm dừng tăng ngân sách 7 ngày.
+- Luật chạy đầu tiên: Luật 1 được kiểm trước nhưng chưa kích hoạt vì thiếu G2 thực tế và số khách mới từ quảng cáo. Giữ nguyên ngân sách theo guardrail khi W1 giảm 58% → 55% → 49% và O2 chưa rõ.
 - Tôi sẽ KHÔNG: mua thêm lượt cài để bù mức giảm 6 điểm % W1 so với đợt 2.

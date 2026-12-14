@@ -5,7 +5,7 @@
 - Cập nhật: 14/12/2026
 - ĐÈN BẬT TRƯỚC: L1 · Quay lại tuần 2 · XÁM. W1 đợt 3 đạt 49% trên cohort W0, chưa có mẫu số toàn bộ đăng ký.
 
-[Khối 2](../docs/08-khoi-2-so-thang-dau.md) · Đợt 3 còn 13% ở W6, thấp hơn đợt 2 tới 19 điểm %. Chưa thể quy nguyên nhân cho quảng cáo.
+[Khối 2](../docs/08-khoi-2-so-thang-dau.md) · Đợt 3 giảm từ 49% ở W1 xuống 13% ở W6 (−36 điểm %). Đợt 2 giảm từ 55% xuống 32% (−23 điểm %). Chênh lệch giữa hai đợt tăng từ 6 lên 19 điểm %. Ưu tiên tìm lý do người dùng ngừng ghi sau tuần đầu.
 
 ## Chỉ số
 
@@ -23,14 +23,14 @@ Mức vàng nằm trên trần xanh đến hết trần vàng. [Kịch bản Kh�
 
 ## 5 luật (⏹ = luật ngừng)
 
-1. ⏹ NẾU W1 thấp hơn cả hai đợt trước TRONG 3 đợt VÀ W0 đều 100% THÌ dừng tăng chi 7 ngày, tách kênh KHÔNG THÌ cấm mua thêm lượt cài.
+1. ⏹ NẾU G2 > 6 tháng TRONG 1 tháng VÀ đủ hóa đơn AI, ≥30 khách mới từ quảng cáo THÌ dừng tăng chi 7 ngày, tách W1 theo kênh KHÔNG THÌ cấm mua thêm lượt cài.
 2. ⏹ NẾU O1 > 95.000đ TRONG 2 tuần liền VÀ ≥10 khách nặng/tuần THÌ dừng tạo lại KHÔNG THÌ cấm cắt phút toàn bộ.
 3. NẾU O2 > 29.000đ TRONG 2 tuần liền VÀ ≥100 khách trả phí/tuần THÌ thử mô hình rẻ trên 10% cuộc ngắn KHÔNG THÌ cấm hạ chất lượng đại trà.
 4. ⏹ NẾU O3 > 426.000đ TRONG tháng VÀ ≥30 khách quảng cáo mới trả phí THÌ dừng nhóm đắt nhất KHÔNG THÌ cấm giảm giá.
-5. NẾU G1 > 16,90% TRONG tháng VÀ ≥100 khách đầu kỳ THÌ gọi 10 khách hủy KHÔNG THÌ cấm tặng tháng đại trà.
+5. NẾU L1 dưới mốc gộp TRONG 2 đợt sau khi khóa mốc VÀ ≥100 đăng ký đủ 14 ngày/đợt THÌ thử nhắc lịch lần hai trên 50% người đồng ý KHÔNG THÌ cấm nhắc hằng ngày.
 
 - GUARDRAIL: Khi tăng L1, giữ O2 ≤ 29.000đ/người/tháng. Vượt trần thì hoàn tác thử nghiệm, thiếu số thì chưa mở rộng.
-- LUẬT CHẠY ĐẦU TIÊN: Luật 1 · W1 giảm 58% → 55% → 49% ở ba đợt cùng W0 = 100%. Tạm dừng tăng ngân sách 7 ngày. Đây là biện pháp tạm thời. Chưa đủ dữ liệu kích hoạt luật theo màu.
+- LUẬT CHẠY ĐẦU TIÊN: Luật 1 được kiểm trước nhưng chưa kích hoạt vì thiếu G2 thực tế và số khách mới từ quảng cáo. Giữ nguyên ngân sách theo guardrail khi W1 giảm 58% → 55% → 49% và O2 chưa rõ.
 
 ## Cổng 90 ngày
 
