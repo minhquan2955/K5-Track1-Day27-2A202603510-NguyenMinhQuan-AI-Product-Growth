@@ -1,4 +1,4 @@
-<p align="center">
+﻿<p align="center">
   <img alt="Python" src="https://img.shields.io/badge/python-3.9%2B-2e548a?style=flat-square">
   <img alt="Buổi" src="https://img.shields.io/badge/th%E1%BB%B1c%20h%C3%A0nh-120%20ph%C3%BAt-1a3355?style=flat-square">
   <img alt="Hình thức" src="https://img.shields.io/badge/c%C3%A1%20nh%C3%A2n-kh%C3%B4ng%20c%E1%BA%A7n%20code-2f8f5b?style=flat-square">
@@ -96,10 +96,10 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Keeply" / "B · Harbor Docs" / "C · Tổng đài AI đặt vé" / "D · tên sản phẩm của bạn" -->
+- Họ và tên: Nguyễn Minh Quân
+- Mã học viên: 2A202603510
+- Lớp: L3 - Track 1
+- Bài đã chọn: A · Keeply
 
 | Trạm | Ở đâu |
 |---|---|
@@ -114,6 +114,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1 · Quay lại tuần 2 · XÁM. W1 đợt 3 đạt 49% trên cohort W0, chưa có mẫu số toàn bộ đăng ký.
+- Luật chạy đầu tiên: Luật 1 · W1 giảm 58% → 55% → 49% ở ba đợt cùng W0 = 100%. Tạm dừng tăng ngân sách 7 ngày.
+- Tôi sẽ KHÔNG: mua thêm lượt cài để bù mức giảm 6 điểm % W1 so với đợt 2.

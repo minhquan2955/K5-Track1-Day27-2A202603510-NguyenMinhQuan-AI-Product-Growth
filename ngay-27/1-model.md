@@ -1,31 +1,31 @@
-# Trạm 1 · Chốt mô hình và lấy bộ chỉ số
+﻿# Keeply · Mô hình hôm nay
 
-Cách làm: [docs/03](../docs/03-tram-1-mo-hinh.md). Trả lời theo **thực tế hôm nay**, không theo kế hoạch năm sau. Giữ nguyên chữ trước dấu `:` để script đọc được.
+- Ai trả tiền: Cá nhân tự mua gói 99.000đ/tháng.
+- Ai dùng: Người dự họp tự ghi và đọc biên bản, kể cả người dùng miễn phí ba cuộc mỗi tháng.
+- Chạm người dùng cuối: Không có trung gian. Keeply nhận âm thanh và trả biên bản trực tiếp trong ứng dụng.
+- Loại: B2C
+- Câu chốt: Keeply là B2C vì cá nhân tự mua gói cho mình và trực tiếp dùng app để biến cuộc họp thành biên bản.
 
-## Ba câu hỏi
+## Bộ chỉ số B2C
 
-- Ai trả tiền: <!-- TODO: ai ký séc, ai bấm thanh toán HÔM NAY? Một cá nhân, một doanh nghiệp, hay một đối tác chia doanh thu? -->
-- Ai dùng: <!-- TODO: ai mở sản phẩm hằng ngày, hằng tuần? Có phải cùng người trả tiền không? -->
-- Chạm người dùng cuối: <!-- TODO: có bên trung gian không? Có thì bạn chạm người dùng cuối qua bề mặt cụ thể nào (app, cuộc gọi, dữ liệu, thương hiệu)? Không có trung gian thì ghi "Không có trung gian" và vì sao -->
-
-## Câu chốt loại
-
-- Loại: <!-- TODO: chọn MỘT: B2C / B2B / B2B2C -->
-- Câu chốt: <!-- TODO: một câu có "vì". Mẫu: "Chúng tôi là B2B2C vì tiền đến từ [X], người dùng thật là khách của [X], và chúng tôi chạm được họ qua [bề mặt cụ thể]." -->
-
-## Bộ chỉ số của mô hình: đo được hay chưa
-
-Chép **mọi** chỉ số trong slide "Bộ chỉ số B2C / B2B / B2B2C" của deck Day 27 (trên LMS), đúng bộ của loại bạn vừa chốt. Thêm dòng nếu cần. Cột "Trạng thái" chỉ dùng một trong ba cụm:
-
-- `Đo được hôm nay`: cột 3 ghi số nằm ở đâu (bảng nào, báo cáo nào, Khối 1 hay Khối 2);
-- `Chưa đo được, làm được trong 2 tuần`: cột 3 ghi cần gì;
-- `Chưa biết cách đo`: cột 3 ghi vì sao. Ô này ghi thật, không giấu.
+Đối chiếu [Khối 1](../docs/02-bon-de.md) và [Khối 2](../docs/08-khoi-2-so-thang-dau.md). Danh sách theo dữ liệu đề, chưa đối chiếu được slide LMS. Hai tuần là thời gian thiết lập phép đo, một số chỉ số cần chờ hết kỳ.
 
 | Chỉ số | Trạng thái | Số nằm ở đâu / cần gì để đo |
 |---|---|---|
-| <!-- TODO: tên chỉ số trong deck --> | <!-- TODO --> | <!-- TODO --> |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
+| Đăng ký mới | Đo được hôm nay | Khối 2 · 12.000 |
+| Kích hoạt ngày đầu | Đo được hôm nay | Khối 2 · 4.080/12.000 = 34% |
+| Giữ chân W1/W4/W6 | Đo được hôm nay | Khối 2 · đợt 3 đạt 49%/20%/13% |
+| Dùng thử sang trả phí | Đo được hôm nay | Khối 2 · 5,1% trên người thử |
+| Trả phí và miễn phí | Đo được hôm nay | Khối 2 · 610 và 9.000 |
+| MRR theo giá niêm yết | Đo được hôm nay | 610 × 99.000 = 60.390.000đ nếu đều mua gói tháng |
+| Lãi gộp trước phí miễn phí theo định mức | Đo được hôm nay | Khối 1 · 71.000/99.000 ≈ 71,72% |
+| L1 · Lặp lại hai tuần | Chưa đo được, làm được trong 2 tuần | Ghép ID đăng ký với hai tuần ghi thành công |
+| L2 · Kích hoạt 7 ngày | Chưa đo được, làm được trong 2 tuần | Thời điểm ghi lần đầu so với đăng ký |
+| O1, O2 · AI nhóm nặng và bình quân | Chưa đo được, làm được trong 2 tuần | Sổ chi phí theo ID và gói, Khối 1 chỉ cho định mức |
+| O3 · CAC thực | Chưa đo được, làm được trong 2 tuần | Chi theo kênh và hóa đơn đầu tiên |
+| G1 · Rời gói | Chưa đo được, làm được trong 2 tuần | Nối thuê bao đầu và cuối tháng |
+| G2 · Hoàn vốn | Chưa đo được, làm được trong 2 tuần | Ghép O2 với O3 cùng kỳ |
+| DAU, WAU, MAU và DAU/MAU | Chưa đo được, làm được trong 2 tuần | Đếm ID ghi thành công theo ngày, tuần và tháng |
+| Tần suất sử dụng | Chưa đo được, làm được trong 2 tuần | Số cuộc họp thành công trên người ghi mỗi tuần |
+| ARPU và ARPPU | Chưa đo được, làm được trong 2 tuần | Doanh thu thuần và số tài khoản hoạt động, tách người mua |
+| LTV và LTV/CAC thực tế | Chưa biết cách đo | Thiếu lịch sử sống của nhiều cohort trả phí và chi phí suốt vòng đời |
