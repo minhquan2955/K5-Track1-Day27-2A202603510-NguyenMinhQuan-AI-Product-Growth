@@ -3,55 +3,54 @@
 - Sản phẩm: Keeply
 - Loại: B2C
 - Cập nhật: 14/12/2026
-- ĐÈN BẬT TRƯỚC: L1 · Quay lại tuần 2 · XÁM. W1 đợt 3 đạt 49% trên cohort W0, chưa có mẫu số toàn bộ đăng ký.
-
-[Khối 2](../docs/08-khoi-2-so-thang-dau.md) · Đợt 3 giảm từ 49% ở W1 xuống 13% ở W6 (−36 điểm %). Đợt 2 giảm từ 55% xuống 32% (−23 điểm %). Chênh lệch giữa hai đợt tăng từ 6 lên 19 điểm %. Ưu tiên tìm lý do người dùng ngừng ghi sau tuần đầu.
+- ĐÈN BẬT TRƯỚC: R1 · Giữ chân sau D30 · hiện −3 điểm % (đợt 3 từ 16% xuống 13%) · ĐỎ.
 
 ## Chỉ số
 
 | Tầng | id | Chỉ số | Hiện | Xanh / Vàng / Đỏ | Nguồn | Báo trước cho | Màu |
 |---|---|---|---|---|---|---|---|
-| BÁO SỚM | L1 | Quay lại tuần 2 | W1 tham khảo 49% | chưa có mốc | TỰ ĐO | O3 | XÁM |
-| BÁO SỚM | L2 | Kích hoạt 7 ngày | Ngày 1 = 4.080/12.000 = 34% | chưa có mốc | TỰ ĐO | O3 | XÁM |
-| VẬN HÀNH | O1 | AI nhóm nặng | 610 × 10% = 61 người cuối kỳ, thiếu phí | ≤85.000đ / ≤95.000đ / >95.000đ | TỰ TÍNH | G2 | XÁM |
-| VẬN HÀNH | O2 | AI mỗi khách trả phí | Thiếu phí thực | ≤28.000đ / ≤29.000đ / >29.000đ | TỰ TÍNH | G2 | XÁM |
-| VẬN HÀNH | O3 | CAC quảng cáo | Thiếu chi theo kênh | ≤420.000đ / ≤426.000đ / >426.000đ | TỰ TÍNH | G2 | XÁM |
-| KẾT QUẢ | G1 | Rời gói tháng | Thiếu đầu kỳ | ≤5,63% / ≤16,90% / >16,90% | TỰ TÍNH | — | XÁM |
-| KẾT QUẢ | G2 | Hoàn vốn đơn giản | Thiếu O2, O3 | ≤5,92 tháng / ≤6 tháng / >6 tháng | TỰ TÍNH | — | XÁM |
+| BÁO SỚM | R1 | Giữ chân sau D30 | 13 − 16 = −3 đpt | ≥0 đpt / <0 đpt một đợt / <0 đpt ≥2 đợt liên tiếp | TỰ ĐO | M1 | ĐỎ |
+| BÁO SỚM | D1 | Kích hoạt ngày đầu | 4.080/12.000 = 34% | >30% / =30% / <30% | TỰ ĐO | T1 | XANH |
+| BÁO SỚM | H1 | AI nhóm nặng / giá gói | Thiếu hóa đơn nhóm | <30% / 30–60% / >60% | TỰ TÍNH | G2 | XÁM |
+| VẬN HÀNH | T1 | Thử sang trả phí | 5,1% theo đề | >8,5% / 5–8,5% / <5% | NGÀNH | G2 | VÀNG |
+| VẬN HÀNH | M1 | Giữ gói tháng 12 | Chưa đủ 12 tháng | >30% / 21–30% / <21% | NGÀNH | V1 | XÁM |
+| VẬN HÀNH | O2 | AI mỗi khách trả phí | Thiếu phí thực | ≤28.000đ / >28.000đ đến ≤29.000đ / >29.000đ | TỰ TÍNH | G2 | XÁM |
+| KẾT QUẢ | V1 | LTV/CAC | Thiếu tỷ lệ rời và CAC | ≥3 lần / ≥1 đến <3 lần / <1 lần | TỰ TÍNH | — | XÁM |
+| KẾT QUẢ | G2 | Hoàn vốn đơn giản | Thiếu O2 và CAC | ≤5,92 tháng / >5,92 đến ≤6 tháng / >6 tháng | TỰ TÍNH | — | XÁM |
 
-Mức vàng nằm trên trần xanh đến hết trần vàng. [Kịch bản Khối 1](3-thresholds.md) cho hoàn vốn 5,92 tháng trước phí miễn phí. Riêng 9.000 người miễn phí có thể tốn 9.000 × 2.500 = 22,5 triệu đồng/tháng nếu dùng đủ tháng. Phân bổ khoản này cho 610 khách, đóng góp còn 71.000 − 22.500.000/610 ≈ 34.115đ/khách. Khi đó hoàn vốn khoảng 12,31 tháng, gấp đôi mục tiêu. Đây là ước tính theo số cuối kỳ.
+[Khối 2](../docs/08-khoi-2-so-thang-dau.md) · Đợt 2 đã đi ngang ở W7, đợt 3 chưa có W7. R1 chỉ cảnh báo ở W6. Chưa thể kết luận về D60 hay nguyên nhân do quảng cáo.
+
+**Rủi ro chi phí** · Theo định mức, H1 = 85.000/99.000 ≈ 85,86%, vượt 60%. Nếu 9.000 người miễn phí dùng đủ tháng, hoàn vốn sau phân bổ = 420.000 ÷ (71.000 − 9.000 × 2.500/610) ≈ 12,31 tháng. Hai ước tính này cần hóa đơn xác nhận.
 
 ## 5 luật (⏹ = luật ngừng)
 
-1. ⏹ NẾU G2 > 6 tháng TRONG 1 tháng VÀ đủ hóa đơn AI, ≥30 khách mới từ quảng cáo THÌ dừng tăng chi 7 ngày, tách W1 theo kênh KHÔNG THÌ cấm mua thêm lượt cài.
-2. ⏹ NẾU O1 > 95.000đ TRONG 2 tuần liền VÀ ≥10 khách nặng/tuần THÌ dừng tạo lại KHÔNG THÌ cấm cắt phút toàn bộ.
-3. NẾU O2 > 29.000đ TRONG 2 tuần liền VÀ ≥100 khách trả phí/tuần THÌ thử mô hình rẻ trên 10% cuộc ngắn KHÔNG THÌ cấm hạ chất lượng đại trà.
-4. ⏹ NẾU O3 > 426.000đ TRONG tháng VÀ ≥30 khách quảng cáo mới trả phí THÌ dừng nhóm đắt nhất KHÔNG THÌ cấm giảm giá.
-5. NẾU L1 dưới mốc gộp TRONG 2 đợt sau khi khóa mốc VÀ ≥100 đăng ký đủ 14 ngày/đợt THÌ thử nhắc lịch lần hai trên 50% người đồng ý KHÔNG THÌ cấm nhắc hằng ngày.
+1. ⏹ NẾU R1 < 0 đpt TRONG 2 đợt liên tiếp VÀ cả hai có W5 và W6 cùng mẫu gốc W0 THÌ Dừng quảng cáo 3 tuần KHÔNG THÌ Không mua thêm lượt cài để bù người rời đi.
+2. NẾU D1 < 30% TRONG 2 tuần liên tiếp VÀ ≥100 đăng ký mỗi tuần THÌ Rút gọn bước cấp quyền micro cho nửa số người mới và so D1 KHÔNG THÌ Không tính biên bản mẫu để nâng D1.
+3. ⏹ NẾU H1 > 60% TRONG 1 tháng VÀ đủ hóa đơn của nhóm 10% nặng nhất THÌ Dừng tạo lại tự động và thử gói tính theo phút vượt hạn mức KHÔNG THÌ Không tăng giá đồng loạt.
+4. NẾU T1 < 5% TRONG 1 tháng VÀ ≥100 lượt hết thử lần đầu THÌ Thử màn hình nâng cấp sau biên bản thứ ba trên 50% mẫu KHÔNG THÌ Không giảm giá đại trà.
+5. NẾU O2 > 29.000đ TRONG 2 tuần dự phóng liên tiếp VÀ ≥100 khách trả phí mỗi tuần THÌ Thử mô hình rẻ hơn trên 10% cuộc họp dưới 15 phút và so lỗi thiếu đầu việc KHÔNG THÌ Không hạ chất lượng mọi cuộc họp.
 
-- GUARDRAIL: Khi tăng L1, giữ O2 ≤ 29.000đ/người/tháng. Vượt trần thì hoàn tác thử nghiệm, thiếu số thì chưa mở rộng.
-- LUẬT CHẠY ĐẦU TIÊN: Luật 1 được kiểm trước nhưng chưa kích hoạt vì thiếu G2 thực tế và số khách mới từ quảng cáo. Giữ nguyên ngân sách theo guardrail khi W1 giảm 58% → 55% → 49% và O2 chưa rõ.
+- GUARDRAIL: Khi tăng D1, giữ O2 ≤ 29.000đ/tháng. Vượt thì hoàn tác, thiếu số thì chưa mở rộng.
+- LUẬT CHẠY ĐẦU TIÊN: Luật 1 ⏹ · Đợt 2 giảm 33% → 32%, đợt 3 giảm 16% → 13% ở cùng W5–W6. Dừng quảng cáo 3 tuần.
 
 ## Cổng 90 ngày
 
-Ngày 0 là 14/12/2026. Dùng đợt 3 làm sàn học và đợt 2 làm mốc phục hồi. Lưu báo cáo cùng cấu trúc [bảng giữ chân](../docs/08-khoi-2-so-thang-dau.md) cho đợt mới nhất đủ tuổi tại mỗi cổng.
+Tính từ 14/12/2026 theo trang 51. Mỗi cổng lưu báo cáo đợt mới nhất đủ tuổi.
 
 | Cổng | Chỉ số | Ngưỡng | Bằng chứng | Nếu trượt |
 |---|---|---|---|---|
-| Ngày 30 | W1 | ≥49% | Bảng W1 theo nguồn kèm ID ẩn danh | FIX thử nhắc lịch họp thứ hai |
-| Ngày 60 | W4 | ≥34% | Báo cáo W4 từ log tạo biên bản | PIVOT sang người có lịch họp định kỳ |
-| Ngày 90 | W6 | ≥32% | Báo cáo W6 đối soát với cohort W0 | KILL chiến dịch thu hút đại trà |
+| Ngày 30 | D1 | >30% | Log đăng ký ghép biên bản đầu theo ID | FIX rút gọn cấp quyền |
+| Ngày 60 | Giữ chân D60 trừ D30 | ≥0 đpt | Bảng tỷ lệ ghi thật ngày 24–30 và 54–60 trên cùng đợt W0 | PIVOT sang nhóm họp định kỳ |
+| Ngày 90 | T1 | >5% | Đối soát ID hết thử và giao dịch đầu | KILL gói thử hiện tại |
 
-- KILL CRITERIA: Ngày 14/03/2027, nếu W6 của đợt mới nhất đủ tuổi dưới 32% thì dừng chiến dịch thu hút đại trà.
+- KILL CRITERIA: Ngày 14/03/2027, dừng gói thử hiện tại nếu T1 tháng gần nhất đã chốt ≤5%.
 
 ## Chưa đo được
 
 | Chỉ số | Cần gì để đo | Khi nào có số |
 |---|---|---|
-| L1 | Ghép ID đăng ký với hai tuần ghi thật | 11/01/2027 |
-| L2 | Log đủ 168 giờ từ đăng ký | 04/01/2027 |
-| O1 | Xếp hạng phí AI theo ID trả phí | 01/01/2027 |
-| O2 | Hóa đơn AI và danh sách gói trong tháng | 01/01/2027 |
-| O3 | Chi quảng cáo và lượt mua đầu theo kênh | 01/01/2027 |
-| G1 | So ID trả phí đầu và cuối tháng | 01/02/2027 |
-| G2 | Đóng góp và CAC tháng 12 | 01/01/2027 |
+| H1 | Xếp hạng hóa đơn AI theo ID trả phí | 01/01/2027 |
+| M1 | Đối chiếu đợt mua 14/12/2026 sau 12 tháng | 14/12/2027 |
+| O2 | Tổng phí AI trả tiền và ID gói | 01/01/2027 |
+| V1 | Tỷ lệ rời, CAC và O2 tháng 1 | 01/02/2027 |
+| G2 | CAC và O2 tháng 12 | 01/01/2027 |

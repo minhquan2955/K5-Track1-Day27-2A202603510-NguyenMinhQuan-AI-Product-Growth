@@ -1,42 +1,42 @@
-﻿# Keeply · 5 luật xử lý
+﻿# Keeply · Luật xử lý
 
-Ưu tiên kiểm tra Luật 1 khi chốt tháng vì nó bắt được trường hợp cả CAC lẫn phí AI cùng tăng nhẹ. Chẳng hạn CAC 426.000đ và AI 29.000đ đều ở vùng vàng nhưng 426.000 ÷ 70.000 ≈ 6,09 tháng đã vượt trần. Các cỡ mẫu dưới đây là quy ước vận hành đề xuất.
+Luật 1 và 3 theo tình huống B2C trang 34. R1 xét ở cùng tuổi W6, sau đó kiểm tra tiếp đến D60. Cỡ mẫu thử nghiệm là đề xuất vận hành.
 
-## Luật 1 · G2 ⏹
-- NẾU: G2 > 6 tháng theo phép tính G2 ở Trạm 3
-- TRONG: 1 tháng đã chốt chi phí
-- VÀ: ít nhất 30 khách mua mới từ quảng cáo và đủ hóa đơn AI cùng kỳ
-- THÌ: Dừng tăng ngân sách chiến dịch trong 7 ngày, tách W1 theo nguồn và phỏng vấn 5 người chỉ ghi một lần
+## Luật 1 · R1 ⏹
+- NẾU: R1 < 0 đpt
+- TRONG: 2 đợt liên tiếp
+- VÀ: cả hai có W5 và W6 cùng mẫu gốc W0
+- THÌ: Dừng quảng cáo 3 tuần, phỏng vấn 5 người ngừng ghi và thử nhắc lịch họp tiếp theo
 - KHÔNG THÌ: Không mua thêm lượt cài để bù người rời đi
 
-## Luật 2 · O1 ⏹
-- NẾU: AI nhóm nặng > 95.000đ/người/tháng
-- TRONG: 2 lần dự phóng tuần liên tiếp
-- VÀ: mỗi lần có ít nhất 10 khách nhóm nặng
-- THÌ: Dừng tự động tạo lại biên bản khi mở lại cuộc họp, dùng bản đã lưu
-- KHÔNG THÌ: Không cắt thời lượng tất cả khách vì nhóm nặng
+## Luật 2 · D1
+- NẾU: D1 < 30%
+- TRONG: 2 tuần liên tiếp
+- VÀ: ≥100 đăng ký mỗi tuần
+- THÌ: Rút gọn bước cấp quyền micro cho nửa số người mới và so D1
+- KHÔNG THÌ: Không tính biên bản mẫu để nâng D1
 
-## Luật 3 · O2
-- NẾU: AI bình quân > 29.000đ/người/tháng
+## Luật 3 · H1 ⏹
+- NẾU: H1 > 60%
+- TRONG: 1 tháng
+- VÀ: đủ hóa đơn của nhóm 10% nặng nhất
+- THÌ: Dừng tạo lại tự động và thử gói tính theo phút vượt hạn mức
+- KHÔNG THÌ: Không tăng giá đồng loạt
+
+## Luật 4 · T1
+- NẾU: T1 < 5%
+- TRONG: 1 tháng
+- VÀ: ≥100 lượt hết thử lần đầu
+- THÌ: Thử màn hình nâng cấp sau biên bản thứ ba trên 50% mẫu
+- KHÔNG THÌ: Không giảm giá đại trà
+
+## Luật 5 · O2
+- NẾU: O2 > 29.000đ
 - TRONG: 2 tuần dự phóng liên tiếp
-- VÀ: mỗi tuần đủ 100 khách trả phí
-- THÌ: Chuyển thử 10% cuộc họp ngắn dưới 15 phút sang mô hình rẻ hơn và so lỗi thiếu đầu việc
-- KHÔNG THÌ: Không giảm chất lượng toàn bộ cuộc họp để hạ phí
-
-## Luật 4 · O3 ⏹
-- NẾU: CAC quảng cáo > 426.000đ
-- TRONG: 1 tháng đã chốt
-- VÀ: ít nhất 30 khách mua mới từ quảng cáo
-- THÌ: Dừng nhóm quảng cáo có CAC cao nhất trong tuần tới
-- KHÔNG THÌ: Không giảm giá gói tháng để kéo chuyển đổi
-
-## Luật 5 · L1
-- NẾU: L1 thấp hơn mốc gộp hai đợt TỰ ĐO ở Trạm 3 (chênh lệch < 0 điểm %)
-- TRONG: 2 đợt tuần liên tiếp sau khi khóa mốc ngày 11/01/2027
-- VÀ: mỗi đợt có ít nhất 100 đăng ký đủ 14 ngày
-- THÌ: Thử nhắc lịch cuộc họp thứ hai cho một nửa số người đồng ý nhận tin, chia ngẫu nhiên và so L1 sau 14 ngày
-- KHÔNG THÌ: Không gửi thông báo hằng ngày để tăng lượt mở app
+- VÀ: ≥100 khách trả phí mỗi tuần
+- THÌ: Thử mô hình rẻ hơn trên 10% cuộc họp dưới 15 phút và so lỗi thiếu đầu việc
+- KHÔNG THÌ: Không hạ chất lượng mọi cuộc họp
 
 ## Guardrail
 
-- Khi tăng L1, giữ O2 ≤ 29.000đ/người/tháng. Vượt trần thì hoàn tác thử nghiệm, thiếu số thì chưa mở rộng.
+- Khi tăng D1, giữ O2 ≤ 29.000đ/tháng. Vượt thì hoàn tác, thiếu số thì chưa mở rộng.
